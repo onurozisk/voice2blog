@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Glassmorphism Utilities */
+.glass {
+    @apply bg-surface-translucent backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+.glass-dark {
+    @apply bg-surface-darkTranslucent backdrop-blur-md border border-white/5 shadow-lg text-white;
+}
+
+/* Scrollbar Polish */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
